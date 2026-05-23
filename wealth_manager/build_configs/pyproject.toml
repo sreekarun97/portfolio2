@@ -1,0 +1,19 @@
+[project]
+name = "wealthflow"
+version = "1.0.0"
+description = "A premium cross-platform financial wealth management application built using Python and Flet (Flutter UI)."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "flet>=0.21.0",
+    "pandas>=2.0.0",
+    "openpyxl>=3.1.0"
+]
+
+[tool.flet]
+app-name = "WealthFlow"
+package-name = "com.wealthflow.app"
+version-code = 1
+version-name = "1.0.0"
+main-module = "main"
+assets-dir = "assets"
